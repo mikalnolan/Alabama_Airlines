@@ -1,0 +1,5 @@
+Scenario,Demand Scenario,Number of Servers,Replications,Calls Served,Avg Wait (min),Longest Wait (min),Answered Immediately (%),Waited Over 3 min (%),Waited Over 4 min (%),Avg Time in System (min),Server Utilization (%),Idle Time per Server (min),Shift Clear Time (min),Overtime After 6 AM (min),Utilization Within 6 Hours (%),Idle Time Within 6 Hours per Server (min),Shifts with Any Wait Over 4 min (%),Longest Single Wait in Any Shift (min)
+Current Demand - 1 Server,Current Demand,1,1000,105.457,7.76,21.041,19.175,60.519,54.453,11.014,92.121,29.175,372.393,12.393,91.896,29.175,100.0,68.0
+Current Demand - 2 Servers,Current Demand,2,1000,105.457,0.084,2.357,94.481,0.153,0.029,3.339,47.376,190.613,362.222,2.222,47.306,189.698,2.0,7.0
+Post-Campaign - 1 Server,Post-Campaign Demand,1,1000,123.454,27.017,55.85,4.908,89.032,86.827,30.285,97.796,8.932,412.414,52.414,97.519,8.932,100.0,149.0
+Post-Campaign - 2 Servers,Post-Campaign Demand,2,1000,123.454,0.24,3.591,86.513,0.902,0.291,3.508,55.632,160.887,362.628,2.628,55.576,159.927,18.5,11.0

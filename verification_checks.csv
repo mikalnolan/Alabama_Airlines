@@ -1,0 +1,30 @@
+Area,Check,Result,Detail
+Inputs,Table 13.15 in the program matches the textbook,PASS,
+Inputs,Table 13.15 probabilities sum to 1.00,PASS,sum = 1.00
+Inputs,Table 13.16 in the program matches the textbook,PASS,
+Inputs,Table 13.16 probabilities sum to 1.00,PASS,sum = 1.00
+Inputs,Table 13.17 in the program matches the textbook,PASS,
+Inputs,Table 13.17 probabilities sum to 1.00,PASS,sum = 1.00
+Inputs,"Expected time between calls: 3.39 min (current), 2.91 min (post-campaign)",PASS,
+Inputs,Expected service time: 3.26 min,PASS,
+Inputs,Simulation window is 360 minutes (12:00 a.m. to 6:00 a.m.),PASS,shift_minutes = 360
+Inputs,Every scenario has the planned number of replications,PASS,"1,000 shifts each"
+Queue logic,"Current Demand - 1 Server: all 1,000 shifts x 10 measures recalculated independently",PASS,largest difference = 0.0e+00
+Queue logic,"Current Demand - 2 Servers: all 1,000 shifts x 10 measures recalculated independently",PASS,largest difference = 0.0e+00
+Queue logic,"Post-Campaign - 1 Server: all 1,000 shifts x 10 measures recalculated independently",PASS,largest difference = 0.0e+00
+Queue logic,"Post-Campaign - 2 Servers: all 1,000 shifts x 10 measures recalculated independently",PASS,largest difference = 0.0e+00
+Queue logic,Current Demand - 1 Server: time in system = wait + service time,PASS,largest difference = 3.6e-15
+Queue logic,Current Demand - 2 Servers: time in system = wait + service time,PASS,largest difference = 8.9e-16
+Queue logic,Post-Campaign - 1 Server: time in system = wait + service time,PASS,largest difference = 9.8e-15
+Queue logic,Post-Campaign - 2 Servers: time in system = wait + service time,PASS,largest difference = 8.9e-16
+Six-hour window,Utilization changes by less than 1 percentage point if limited to six hours,PASS,largest change = 0.3 points; no change to the model needed
+Reproducibility,This run reproduces all 40 values of the Colab comparison table,PASS,fixed seed 1234
+Arrivals,Current Demand: exact expected calls per shift lies inside the simulated 95% CI,REVIEW,"simulated 105.46 +/- 0.27, exact 105.94"
+Arrivals,Post-Campaign Demand: exact expected calls per shift lies inside the simulated 95% CI,PASS,"simulated 123.45 +/- 0.36, exact 123.52"
+Replications,"1,000 replications meet the precision criterion for every metric and scenario",PASS,largest requirement = 694 shifts
+Pairing,Current Demand: 1-server and 2-server runs contain the same callers,PASS,
+Pairing,Post-Campaign Demand: 1-server and 2-server runs contain the same callers,PASS,
+Seed,Current Demand - 1 Server: average wait from other seeds falls inside the original 95% CI,REVIEW,"seed 1234: 7.76, other seeds: 7.83 to 8.644"
+Seed,Current Demand - 2 Servers: average wait from other seeds falls inside the original 95% CI,PASS,"seed 1234: 0.084, other seeds: 0.084 to 0.088"
+Seed,Post-Campaign - 1 Server: average wait from other seeds falls inside the original 95% CI,PASS,"seed 1234: 27.017, other seeds: 26.83 to 27.813"
+Seed,Post-Campaign - 2 Servers: average wait from other seeds falls inside the original 95% CI,PASS,"seed 1234: 0.24, other seeds: 0.238 to 0.252"

@@ -1,0 +1,20 @@
+Table,Description,Minutes,Probability,Cumulative Probability,Random Number Interval
+Table 13.15,Time between calls - current demand,1,0.11,0.11,01 to 11
+Table 13.15,Time between calls - current demand,2,0.21,0.32,12 to 32
+Table 13.15,Time between calls - current demand,3,0.22,0.54,33 to 54
+Table 13.15,Time between calls - current demand,4,0.2,0.74,55 to 74
+Table 13.15,Time between calls - current demand,5,0.16,0.9,75 to 90
+Table 13.15,Time between calls - current demand,6,0.1,1.0,91 to 00
+Table 13.16,Time to process a customer inquiry (service time),1,0.2,0.2,01 to 20
+Table 13.16,Time to process a customer inquiry (service time),2,0.19,0.39,21 to 39
+Table 13.16,Time to process a customer inquiry (service time),3,0.18,0.57,40 to 57
+Table 13.16,Time to process a customer inquiry (service time),4,0.17,0.74,58 to 74
+Table 13.16,Time to process a customer inquiry (service time),5,0.13,0.87,75 to 87
+Table 13.16,Time to process a customer inquiry (service time),6,0.1,0.97,88 to 97
+Table 13.16,Time to process a customer inquiry (service time),7,0.03,1.0,98 to 00
+Table 13.17,Time between calls - post-campaign demand,1,0.22,0.22,01 to 22
+Table 13.17,Time between calls - post-campaign demand,2,0.25,0.47,23 to 47
+Table 13.17,Time between calls - post-campaign demand,3,0.19,0.66,48 to 66
+Table 13.17,Time between calls - post-campaign demand,4,0.15,0.81,67 to 81
+Table 13.17,Time between calls - post-campaign demand,5,0.12,0.93,82 to 93
+Table 13.17,Time between calls - post-campaign demand,6,0.07,1.0,94 to 00
