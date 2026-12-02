@@ -28,7 +28,7 @@ This part of the work answers three questions about that simulation:
 | File | What it is | How it is used |
 |---|---|---|
 | `Alabama_Airlines_Simulation.py` | The team's simulation, written by Michael Trapani. | It is the starting point. Nothing in it is changed. The program below runs it. |
-| `Supplementary_Analysis.py` | The program for this part of the assignment. | It runs the simulation, checks it, calculates 95% confidence intervals, and writes every file in the `CSV` and `Figures` folders. |
+| `Supplementary_Analysis.py` | The supplementary analysis that checks the simulation, measures the precision of its results with 95% confidence intervals, and exports the data files and charts, written by Michael Nolan. | It runs the simulation, checks it, calculates 95% confidence intervals, and writes every file in the `CSV` and `Figures` folders. |
 
 ### Data files (`CSV` folder)
 
